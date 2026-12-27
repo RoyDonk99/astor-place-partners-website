@@ -23,7 +23,7 @@ The project is a static Astro site. It can be deployed to Netlify, Vercel, or Gi
 ## Notes
 
 - The homepage uses responsive layouts and custom APP navy/cream styling.
-- The dispenser graphic is currently a CSS illustration and should be replaced with the approved product/rendering photography before public launch.
-- Venue revenue figures are labeled illustrative and not guaranteed.
+- Dispenser images in `public/` are concept renderings. Replace them with higher-resolution originals or product photography when available.
+- No earnings figure is published. Add one only with data to support it.
 - Compliance language is intentionally qualified; confirm final operating requirements with qualified New York counsel before launch.
 - Update imagery and verify all claims, legal language, and business contact details before publishing.
