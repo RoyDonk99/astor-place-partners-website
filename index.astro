@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout>
+  <header class="hero" id="top">
+    <div class="wrap">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Astor Place Partners"></a>
+        <div class="navlinks"><a href="#opportunity">The Opportunity</a><a href="#machine">The Dispenser</a><a href="#service">What We Handle</a><a href="#contact">Contact</a></div>
+        <a class="nav-cta" href="#contact">Talk to us</a>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1>A pouch machine your staff never touch.</h1>
+          <p>We install, stock and service wall-mounted nicotine pouch dispensers in qualifying NYC bars. Your venue shares the profit.</p>
+          <div class="hero-actions"><a class="button button-gold" href="#contact">Talk to us about your bar</a></div>
+          <div class="hero-footnote">Adults 21+ only. Placement is subject to venue eligibility and applicable law.</div>
+        </div>
+        <figure class="hero-photo"><video src="/bar-loop.mp4" poster="/bar-poster.jpg" width="980" height="620" autoplay muted loop playsinline preload="auto" aria-label="Concept video of people in a bar walking past the wall-mounted dispenser and a man using it"></video><button type="button" class="video-toggle">Pause</button></figure>
+        <script>
+          const video = document.querySelector('.hero-photo video');
+          const toggle = document.querySelector('.video-toggle');
+          const sync = () => { toggle.textContent = video.paused ? 'Play' : 'Pause'; };
+          video.addEventListener('play', sync);
+          video.addEventListener('pause', sync);
+          toggle.addEventListener('click', () => (video.paused ? video.play() : video.pause()));
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { video.autoplay = false; video.pause(); }
+          sync();
+        </script>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section opportunity" id="opportunity"><div class="wrap">
+      <div class="section-kicker">01 / The opportunity</div>
+      <div class="opportunity-grid"><div><h2>Customers know<br/>the category.</h2><h2 class="muted-heading">Does your venue serve it?</h2></div><div class="opportunity-copy"><p>Nicotine pouches have moved well beyond a niche shelf item. For qualifying adult-only venues, a compact dispenser can create a convenient point of access and a new commercial opportunity.</p><p>APP is built around one simple idea: make the partnership easy for operators and take the ongoing work off the bar team.</p><a class="inline-link" href="#contact">See if your venue is a fit <span>→</span></a></div></div>
+      <div class="stat-strip"><div><strong>21+</strong><span>Adult-only venue focus</span></div><div><strong>23.6″</strong><span>Unit width</span></div><div><strong>40.5″</strong><span>Unit height</span></div><div><strong>10.2″</strong><span>Unit depth</span></div><div><strong>Weekly</strong><span>Typical restocking cadence</span></div></div>
+    </div></section>
+    <section class="machine-section" id="machine"><div class="wrap machine-grid">
+      <div class="rooms"><figure><img src="/dispenser-app.jpg" width="1100" height="812" loading="lazy" alt="Concept rendering of the APP dispenser on a wall beside a bar" /></figure><figure><img src="/room-lounge.jpg" width="440" height="587" loading="lazy" alt="Rendering of the dispenser on a tiled column in a dark lounge" /></figure><figure><img src="/room-pub.jpg" width="720" height="960" loading="lazy" alt="Rendering of the dispenser on a brick wall in a neighborhood pub" /></figure></div>
+      <div class="machine-copy"><div class="section-kicker">02 / The dispenser</div><h2>Small footprint.<br/><em>Thoughtful placement.</em></h2><p>The unit mounts to the wall, not the bar top or floor. Its compact profile is designed to fit into an appropriate spot without taking over valuable space.</p><div class="dimensions"><div><strong>23.6″</strong><span>WIDTH</span></div><div><strong>40.5″</strong><span>HEIGHT</span></div><div><strong>10.2″</strong><span>DEPTH</span></div></div><p class="micro">Approximate external dimensions, W × H × D. Final placement and clearances are reviewed with each venue.</p><a class="inline-link" href="#contact">Ask about placement <span>→</span></a></div>
+    </div></section>
+    <section class="section service" id="service"><div class="wrap"><div class="section-kicker">03 / The partnership</div><div class="section-heading-row"><div><h2>You run the room.<br/><em>We run the machine.</em></h2></div><p>APP manages the equipment and day-to-day servicing so your staff can stay focused on hospitality.</p></div>
+      <div class="service-grid">
+        <article><span class="service-no">01</span><div class="service-icon">↗</div><h3>Installation</h3><p>We provide the dispenser and coordinate setup in an agreed location that works for the venue.</p></article>
+        <article><span class="service-no">02</span><div class="service-icon">▤</div><h3>Wholesale sourcing</h3><p>We manage product sourcing and wholesale relationships, so the bar does not need to buy or store inventory.</p></article>
+        <article><span class="service-no">03</span><div class="service-icon">⟳</div><h3>Restocking</h3><p>We purchase inventory, replenish the unit and typically visit weekly.</p></article>
+        <article><span class="service-no">04</span><div class="service-icon">✓</div><h3>Age verification</h3><p>The dispenser incorporates an age-verification step. The service is intended for adults 21+ only.</p></article>
+        <article><span class="service-no">05</span><div class="service-icon">▣</div><h3>Compliance & coverage</h3><p>We coordinate operating procedures and maintain appropriate insurance. Any indemnity is governed by the written agreement and policy terms.</p></article>
+        <article><span class="service-no">06</span><div class="service-icon">⌁</div><h3>Machine upkeep</h3><p>We handle routine service and clean up discarded pouches attributable to APP machines during scheduled visits.</p></article>
+      </div>
+    </div></section>
+    <section class="section objections" id="questions"><div class="wrap"><div class="section-kicker">04 / Built around operator concerns</div><div class="section-heading-row"><div><h2>Good questions.<br/><em>Practical answers.</em></h2></div><p>A new amenity has to make sense for the room. Here are the issues we plan around before installation.</p></div>
+      <div class="objection-list">
+        <article><span class="objection-index">01</span><div><h3>“I don't want another thing taking up space.”</h3><p>The dispenser is wall-mounted, only 10.2 inches deep, and never sits on the bar top. We agree on placement with management before installation.</p></div><span class="answer-tag">COMPACT WALL MOUNT</span></article>
+        <article><span class="objection-index">02</span><div><h3>“My bartenders don't need another job.”</h3><p>They don't operate it. APP handles product, inventory, restocking, machine service and scheduled cleanup.</p></div><span class="answer-tag">NO STAFF LIFT</span></article>
+        <article><span class="objection-index">03</span><div><h3>“I don't want compliance or liability headaches.”</h3><p>We build age verification into the service, review venue eligibility and placement, and maintain insurance. Responsibilities and coverage are documented in the venue agreement and remain subject to applicable law and policy terms.</p></div><span class="answer-tag">AGE CHECKS & COVERAGE</span></article>
+        <article><span class="objection-index">04</span><div><h3>“I don't want it to change the feel of my bar.”</h3><p>We focus on neighborhood bars and agree on a discreet wall location with the operator. No oversized floor unit, no bar-top machine, and no change to how your staff runs the room.</p></div><span class="answer-tag">VENUE-FIRST PLACEMENT</span></article>
+      </div>
+      <p class="objection-note">These are common operator considerations and APP's planned mitigations, not quotations attributed to specific venues.</p>
+    </div></section>
+    <section class="economics" id="economics"><div class="wrap economics-grid"><div><div class="section-kicker light">05 / Venue economics</div><h2>A new revenue stream<br/><em>for your bar.</em></h2><p>APP handles the operating side. Your venue participates through a profit-sharing arrangement agreed before installation.</p><div class="economics-note">No equipment purchase. No inventory management. No day-to-day machine operations for your staff.</div></div><div class="profit-card"><span>HOW YOUR VENUE EARNS</span><p>A share of the profit, with terms agreed in writing before installation.</p><small>Earnings are not guaranteed. Results depend on venue traffic, demand, product mix, operating costs and final partnership terms.</small></div></div></section>
+    <section class="section fit"><div class="wrap fit-grid"><div><div class="section-kicker">A good fit for the right room</div><h2>Neighborhood bars.<br/><em>Real regulars.</em></h2></div><div><p>We’re interested in established hospitality venues where the concept, customer base and operating rules make sense for a compliant partnership.</p><ul><li>Sports bars and neighborhood taverns</li><li>Adult-only hospitality environments</li><li>Operators open to a managed amenity</li></ul><p class="micro">Every placement is subject to legal review, age restrictions and venue eligibility. APP does not place equipment where prohibited by applicable law.</p></div></div></section>
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><div><div class="section-kicker light">06 / Start a conversation</div><h2>Could this work<br/><em>in your venue?</em></h2><p>Let’s discuss venue fit, placement and partnership terms.</p></div><div class="contact-box"><span>BUSINESS INQUIRIES</span><a href="mailto:info@astorplacepartners.com">info@astorplacepartners.com ↗</a><a href="tel:+15162324348">(516) 232-4348</a><a class="button button-gold" href="mailto:info@astorplacepartners.com?subject=15-minute%20walkthrough">Schedule 15-minute walkthrough ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-row"><span>ASTOR PLACE PARTNERS · NEW YORK CITY</span><span>© 2026 APP · <a href="mailto:info@astorplacepartners.com">CONTACT</a></span></div><p class="wrap disclaimer">Nicotine is addictive. Products are intended only for adults age 21+. Placement and sales are subject to applicable federal, state and local laws, venue eligibility and age-verification requirements. ZYN is a third-party trademark. Astor Place Partners is not affiliated with, sponsored by or endorsed by ZYN or Philip Morris International. Market activity does not guarantee individual venue sales.</p></footer>
+</BaseLayout>
